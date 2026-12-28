@@ -1,0 +1,8 @@
+{
+  "name": "Aditya Service Centre",
+  "description": "Home appliance repair service in Patna, Bihar for AC, refrigerator, washing machine, LED TV, geyser, and microwave oven.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
